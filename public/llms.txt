@@ -1,0 +1,14 @@
+# QuizForge
+
+> AI-powered study workspace for college students — turn YouTube lectures into notes, flashcards & auto-graded quizzes, with grounded Q&A, SM-2 spaced repetition, and an AI study planner.
+
+QuizForge helps college students revise faster. Paste a YouTube lecture and get a summary, flashcards, and a quiz. Ask questions grounded in the transcript with timestamped citations. Review flashcards on an SM-2 schedule. Plan the week with an AI coach and a Pomodoro timer wired to tasks.
+
+## Pages
+- [Home](/): Product overview and features
+- [Quizzes](/quizzes): Browse and take public quizzes
+- [Study Hub](/study): Paste a YouTube link to generate notes, flashcards and a quiz
+- [Sign in](/auth): Sign in or create an account
+
+## Optional
+- [Sitemap](/sitemap.xml): Machine-readable list of public URLs
