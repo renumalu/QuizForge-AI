@@ -204,6 +204,6 @@ supabase/migrations/          # SQL schema + seed
 
 ---
 
-## License
+Made with love by C R RENUKA
 
-MIT © you.
+FINAL YEAR BE CSE STUDENT
