@@ -44,7 +44,7 @@ jobs:
         run: bun audit --prod --audit-level=high
 
       - name: OSV vulnerability scan (transitive deps)
-        uses: google/osv-scanner-action/osv-scanner-action@v2.0.2
+        uses: google/osv-scanner-action/osv-scanner-action@v2.3.8
         with:
           scan-args: |-
             --lockfile=bun.lock
